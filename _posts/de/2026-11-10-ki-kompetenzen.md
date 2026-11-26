@@ -1,7 +1,7 @@
 --- 
 layout: post
-title: "KI-Kompetenz ist mehr als Prompting – Welche Fähigkeiten wir wirklich brauchen"
-description: "Praktischer Leitfaden zum EU Cyber Resilience Act: zentrale Anforderungen, Security-by-Design, Vulnerability Management, Incident Response, SBOM & inkrementelle Compliance."
+title: "KI-Kompetenz ist mehr als Prompting - Welche Fähigkeiten wir wirklich brauchen"
+description: ""
 image: /images/cyber-resilience-act/thumbnail.jpg
 hero_image: /images/cyber-resilience-act/thumbnail.jpg
 hero_darken: true
@@ -9,11 +9,7 @@ tags: cyber-resilience-act
 lang: de
 ---
 
-KI-Tools wie ChatGPT, Claude oder GitHub Copilot sind mittlerweile aus unserem Arbeitsalltag kaum mehr wegzudenken. Sie schreiben Texte, analysieren Daten, generieren Code und lösen scheinbar mühelos komplexe Probleme. Was früher Stunden dauerte, ist heute manchmal in wenigen Minuten erledigt.
-
-Das klingt nach einem enormen Produktivitätsgewinn. Und das ist es häufig auch.
-
-Doch während wir immer besser darin werden, KI-Tools zu bedienen, stellt sich eine andere Frage: **Welche Kompetenzen brauchen wir eigentlich, um KI sinnvoll einzusetzen?**
+**KI-Tools sind mittlerweile aus unserem Arbeitsalltag kaum mehr wegzudenken.** Sie schreiben Texte, analysieren Daten, generieren Code und lösen scheinbar mühelos komplexe Probleme. Was früher Stunden dauerte, ist heute manchmal in wenigen Minuten erledigt. Das klingt nach einem enormen Produktivitätsgewinn. Und das ist es häufig auch. Dabei stellt sich die Frage: **Welche Kompetenzen brauchen wir eigentlich, um KI sinnvoll einzusetzen?**
 
 Reicht es, gute Prompts zu schreiben? Müssen wir verstehen, wie Large Language Models funktionieren? Oder brauchen wir vielleicht ganz andere Fähigkeiten?
 
