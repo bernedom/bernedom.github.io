@@ -67,19 +67,15 @@ Diese Fähigkeiten sind nicht KI-spezifisch, wir brauchen sie genauso in der Sof
 
 Das Problem dabei? Die KI kompensiert unpräzise Formulierungen oft so gut, dass wir die mangelnde Klarheit unserer eigenen Fragen nicht bemerken. Das ist gleichzeitig ihre Stärke und ihre Gefahr. 
 
-Ein menschlicher Kollege würde bei einer unklaren Aufgabenstellung möglicherweise nachfragen. Ein Sprachmodell liefert hingegen häufig einfach eine plausible Interpretation.
+Ein menschlicher Kollege würde bei einer unklaren Aufgabenstellung möglicherweise nachfragen. Ein Sprachmodell liefert hingegen häufig einfach eine plausible Interpretation ausser es wird explizit darauf hingewiesen, dass Rückfragen erforderlich sind.
 
 > **Nur weil eine KI eine gute Antwort formuliert, bedeutet das nicht, dass wir eine gute Frage gestellt haben.**
 
-Wer nicht in der Lage ist, ein Problem präzise zu beschreiben, wird auch mit dem besten KI-Modell Schwierigkeiten haben, verlässlich gute Resultate zu erzielen.
-
-Deshalb bildet Sprachkompetenz das Fundament unseres Hauses.
-
-## Die drei Säulen der KI-Kompetenz
+Wer nicht in der Lage ist, ein Problem präzise zu beschreiben, wird auch mit dem besten KI-Modell Schwierigkeiten haben, verlässlich gute Resultate zu erzielen. 
 
 ### Digitale Grundkompetenz
 
-Digitale Grundkompetenz bedeutet, dass ein Benutzer überhaupt fähig ist, auf die benötigten digitalen Werkzeuge zuzugreifen und sie sinnvoll zu nutzen. In den Grundzügen kann das heissen einen Browser bedienen zu können, Dateien zu verwalten oder grundlegende Online-Dienste zu nutzen. Je nach Toolset, kann dies aber auch weit mehr sein, wie der Umgang mit CLI (Command Line Interface) Tools oder sogar dem entwickeln eigener Skripte und dienste zur Automatisierung von Aufgaben.
+Auf dem Fundament der Sprachkompetenz bauen die weiteren Säulen der KI-Kompetenz auf, die erste davon ist die Digitale Grundkompetenz. Digitale Grundkompetenz bedeutet, dass ein Benutzer überhaupt fähig ist, auf die benötigten digitalen Werkzeuge zuzugreifen und sie sinnvoll zu nutzen. In den Grundzügen kann das heissen einen Browser bedienen zu können, Dateien zu verwalten oder grundlegende Online-Dienste zu nutzen. Je nach Toolset, kann dies aber auch weit mehr sein, wie der Umgang mit CLI (Command Line Interface) Tools oder sogar dem entwickeln eigener Skripte und dienste zur Automatisierung von Aufgaben.
 
 Auch das begrenzen des Zugriffs der KI-Tools auf bestimmte Systeme oder Daten ist Teil der digitalen Grundkompetenz. Wer hier die Kontrolle verliert, riskiert ungewollte Datenweitergaben oder Sicherheitslücken.
 
@@ -95,20 +91,20 @@ Um KI-Tools sicher und effektiv einsetzen zu können, müssen wir also sowohl di
 
 Eine sensibilisierung darüber zu wissen, welche Daten eine KI zur verfügung hat und welche nicht, ist entscheidend. Einige Informationen befinden sich ausschliesslich im aktuellen Kontext einer Unterhaltung. Andere werden dauerhaft gespeichert. Wieder andere liegen in einer angebundenen Datenbank oder werden bei jeder Anfrage erneut aus einem externen System geladen.
 
-Dabei ist auch zu beachten, dass mehr Daten nicht unbedingt bessere Resultate liefern. Qualität, Relevanz und Korrektheit der Daten sind entscheidend, um verlässliche und nützliche Ergebnisse von KI-Tools zu erhalten. Füttere ich die KI mit irrelevanten oder fehlerhaften Informationen, werden die Resultate entsprechend unzuverlässig sein. 
+Dabei ist auch zu beachten, dass mehr Daten nicht unbedingt bessere Resultate liefern. Qualität, Relevanz und Korrektheit der Daten sind entscheidend, um verlässliche und nützliche Ergebnisse von KI-Tools zu erhalten. Füttere ich die KI mit irrelevanten oder fehlerhaften Informationen, werden die Resultate entsprechend unzuverlässig sein. Die Beurteilung darüber welche Daten relevant und korrekt sind, benötigt wiederum Domänenwissen. 
 
 
 ## Die dritte Säule: Domänenwissen
 
-Ein KI-Modell kann innerhalb weniger Sekunden eine überzeugende Lösung für ein Problem generieren. Aber wer entscheidet, ob diese Lösung tatsächlich sinnvoll und tragfähig ist? Dafür brauchen wir Domänenwissen. Sei es wissen über die Softwareentwicklung, unser Business-Umfeld oder spezifisches Fachwissen in einem bestimmten Bereich.
+Mit den korrekten Daten kann ein KI-Modell schnell überzeugende Lösungen für ein Problem generieren. Aber wer entscheidet, ob diese Lösung tatsächlich sinnvoll und tragfähig ist? Dafür brauchen wir Domänenwissen. Sei es Wissen über die Softwareentwicklung, unser Business-Umfeld oder spezifisches Fachwissen in einem bestimmten Bereich.
 
-Domänenwissen umfasst die fachlichen Kenntnisse, Erfahrungen und Zusammenhänge unseres jeweiligen Arbeitsgebiets.
+Domänenwissen umfasst die fachlichen Kenntnisse, Erfahrungen und Zusammenhänge unseres jeweiligen Arbeitsgebiets aber auch das Verständnis wie die Lösungen zustande kommen. Denn es lohnt sich nicht nur das Ergebnis bewerten zu können, sondern auch zu vestehen, wie die Lösung intern funktioniert. 
 
 Ein Softwareentwickler muss Softwarearchitektur verstehen. Eine Buchhalterin muss die relevanten Buchhaltungsregeln kennen. Ein Medizintechnikunternehmen muss regulatorische Anforderungen berücksichtigen. KI kann uns bei diesen Aufgaben unterstützen. Sie ersetzt aber nicht automatisch das Verständnis für die konkreten Anforderungen und Rahmenbedingungen. Domänenwissen bleibt unerlässlich, wenn wir Verantwortung über die KI-Generierten Lösungen übernehmen wollen.
 
 Domänenwissen bedeutet nicht nur, Regeln auswendig zu kennen. Es bedeutet auch, zu verstehen, warum bestimmte Vorgehensweisen als *Good Practices* gelten und unter welchen Umständen wir davon abweichen können. Manchmal ist ein pragmatischer Hack genau die richtige Lösung. In einem anderen Kontext wäre derselbe Hack ein inakzeptables Risiko. Diesen Unterschied können wir nur beurteilen, wenn wir die fachlichen Zusammenhänge verstehen. Dazu gehören auch die Abhängigkeiten zwischen verschiedenen Systemen, die Ziele einer Organisation und die Konsequenzen technischer Entscheidungen.
 
-**Ohne Domänenwissen können wir KI-Ergebnisse konsumieren, aber nicht zuverlässig beurteilen.**
+**Ohne Domänenwissen können wir KI-Ergebnisse konsumieren, nicht zuverlässig beurteilen.**
 
 Wenn wir KI bereits einsetzen, bevor wir grundlegende fachliche Zusammenhänge verstanden haben, wie entwickeln wir dann die Kompetenz, ihre Ergebnisse kritisch zu hinterfragen? 
 
@@ -128,11 +124,9 @@ Die eigentliche KI-Kompetenz besteht darin, solche Unterschiede zu erkennen.
 Auch innerhalb der generativen KI gibt es erhebliche Unterschiede. Nicht jedes Modell eignet sich für jede Aufgabe gleich gut.
 Ein kleines, lokal betriebenes Modell kann für einfache Klassifikationsaufgaben vollkommen ausreichend sein. Für die Analyse komplexer Zusammenhänge benötigen wir möglicherweise ein leistungsfähigeres Modell. Die Modellwahl hängt also stark von der konkreten Aufgabe und den Rahmenbedingungen ab, das bedingt aber, dass wir verstehen können auf welchen Daten das Modell trainiert wurde und welche Annahmen es trifft. Manche modelle sind "Fantasievoller" als andere und neigen dazu, Informationen zu erfinden, wenn sie auf Unsicherheiten stossen, sind wir uns dem bewusst, können wir das bei der Interpretation der Ergebnisse berücksichtigen.
 
-Wir müssen also nicht nur die Fähigkeiten der Modelle kennen, sondern auch ihre Grenzen und die Bedingungen, unter denen sie zuverlässig arbeiten. Nur so können wir fundierte Entscheidungen treffen, wann und wie wir KI sinnvoll einsetzen.
-
-In anderen Situationen sind Datenschutz, Latenz, Kosten oder die Möglichkeit zur Integration in bestehende Systeme entscheidender als die reine Leistungsfähigkeit.
-
 Auch die KI-Spezifischen werkzeuge und Methoden fallen in die KI-Kompetenz. Während wir anfangs hauptsächlich einzelne Prompts formuliert haben, arbeiten wir heute zunehmend mit komplexeren Setups. Der Umgang mit Skills, Agents und iterativen Agent-Loops erfordert ein tieferes Verständnis der zugrunde liegenden Mechanismen und der Möglichkeiten, die diese Ansätze bieten. 
+
+Wir müssen also nicht nur die Fähigkeiten der Modelle kennen, sondern auch ihre Grenzen und die Bedingungen, unter denen sie zuverlässig arbeiten. Nur so können wir fundierte Entscheidungen treffen, wann und wie wir KI sinnvoll einsetzen. Zum sinnvollen Einsatz gehört auch, dass wir die richtigen Werkzeuge und Methoden auswählen können. Für Softwareentwickler gehört nicht nur die Kompetenz im Umgang mit KI dazu, sondern zunehmend auch die Fähigkeit KI in bestehende Softwarelösungen zu integrieren wo dies sinnvoll ist.
 
 ## KI-Kompetenz entbindet uns nicht von der Verantwortung
 
