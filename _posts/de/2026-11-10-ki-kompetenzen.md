@@ -5,7 +5,7 @@ description: ""
 image: /images/ki-kompetenz/KI-skills.png
 hero_image: /images/ki-kompetenz/KI-skills.png
 hero_darken: true
-tags: ai, ki, kompetenzen
+tags: ai ki
 lang: de
 ---
 
