@@ -20,7 +20,7 @@ The discussion often focuses on tools, prompting techniques and the latest model
 
 Using AI effectively requires several building blocks to work together so that the technology can unfold its full potential. Only when all elements are present and well developed can AI be used successfully. This applies both to individuals who use AI in their daily work and to organizations that want to use AI strategically.
 
-{%include figure.html url="images/ki-kompetenz/KI-skills.png" description="The house of AI competencies: language competence as the foundation, basic digital competence, data competence and domain knowledge as the supporting pillars, tied together by AI competence"%}
+{%include figure.html url="images/ki-kompetenz/AI-skills.png" description="The house of AI competencies: language competence as the foundation, basic digital competence, data competence and domain knowledge as the supporting pillars, tied together by AI competence"%}
 
 Because AI products are controlled through natural language, they are particularly easy to access. We don't need to master complex programming languages or have deep technical knowledge to use them. Nevertheless, the ability to express ourselves clearly and precisely is crucial for using AI successfully. This makes **language competence** the foundation for all other AI competencies.
 
