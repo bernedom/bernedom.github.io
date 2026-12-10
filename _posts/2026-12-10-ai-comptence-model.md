@@ -2,8 +2,8 @@
 layout: post
 title: "AI Competence Is More Than Prompting - The Skills We Really Need"
 description: "Successful use of AI takes more than good prompts. A house of competencies, with language competence as the foundation, basic digital competence, data competence and domain knowledge as pillars, shows what AI competence really builds on."
-image: /images/ki-kompetenz/KI-skills.png
-hero_image: /images/ki-kompetenz/KI-skills.png
+image: /images/ki-kompetenz/AI-skills.png
+hero_image: /images/ki-kompetenz/AI-skills.png
 hero_darken: true
 tags: ai
 lang: en
