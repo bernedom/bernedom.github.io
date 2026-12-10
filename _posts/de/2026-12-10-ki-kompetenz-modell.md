@@ -1,7 +1,7 @@
 --- 
 layout: post
 title: "KI-Kompetenz ist mehr als Prompting - Welche Fähigkeiten wir wirklich brauchen"
-description: ""
+description: "Der erfolgreiche Einsatz von KI braucht mehr als gute Prompts. Ein Kompetenzhaus mit Sprachkompetenz als Fundament sowie digitaler Grundkompetenz, Datenkompetenz und Domänenwissen als Säulen zeigt, worauf KI-Kompetenz wirklich aufbaut."
 image: /images/ki-kompetenz/KI-skills.png
 hero_image: /images/ki-kompetenz/KI-skills.png
 hero_darken: true
