@@ -1,14 +1,21 @@
 - name: Services
   link: /services/
   dropdown:
-    - name: Software Delivery Consulting
-      link: /services/software-delivery-consulting/
-    - name: Workshops
-      link: /services/workshops/
-    - name: Software Projects
+    - name: Overview
+      link: /services/
+    - name: Software Engineering & Modernization
       link: /services/project-work/
-
-- name: Blog
+    - name: Build Systems & CMake
+      link: /services/cmake-expertise/
+    - name: CI/CD & Developer Productivity
+      link: /services/software-delivery-consulting/
+    - name: Consulting, Coaching & Training
+      link: /services/workshops/
+    - name: Assessments
+      link: /services/assessments/
+- name: Showcase
+  link: /showcase/
+- name: Articles
   link: /blog/
   dropdown:
     - name: All Articles
@@ -17,14 +24,12 @@
       link: /search/
 - name: CMake Best Practices
   link: /cmake-best-practices/
-- name: Showcase
-  link: /showcase/
 - name: About
   link: /about/
   dropdown:
     - name: About
-      link: /about
-    - name: Contact
-      link: /about/contact
+      link: /about/
     - name: Privacy Policy
       link: /about/privacy
+- name: Contact
+  link: /about/contact

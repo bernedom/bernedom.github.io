@@ -1,0 +1,41 @@
+# End-of-article call to action. The topic is picked from the post's tags
+# (see _includes/article-cta.html). Edit the texts here.
+button: Discuss your project
+button_link: /about/contact
+topics:
+  cmake:
+    heading: Is your build system holding your team back?
+    text: >
+      I modernize CMake-based build systems and help teams get dependencies,
+      presets and cross-platform builds under control. A CMake & Build System
+      Health Check is a low-risk way to start.
+    link: /services/cmake-expertise/
+    link_text: CMake & build system services
+  cicd:
+    heading: Slow or expensive pipelines?
+    text: >
+      I analyse CI/CD pipelines based on measurements and work on shorter
+      feedback loops, reproducible builds and lower infrastructure costs.
+    link: /services/software-delivery-consulting/
+    link_text: CI/CD & developer productivity
+  embedded:
+    heading: Building an embedded Linux product?
+    text: >
+      From Yocto layers to secure boot, encryption and signed OTA updates:
+      I support teams building and maintaining embedded devices.
+    link: /services/project-work/
+    link_text: Software engineering & modernization
+  engineering:
+    heading: Complex codebase, not enough capacity?
+    text: >
+      I work hands-on with C++ and Rust teams on modernization, refactoring
+      and development of long-lived software products.
+    link: /services/project-work/
+    link_text: Software engineering & modernization
+  default:
+    heading: Have a similar challenge in your team?
+    text: >
+      I help engineering teams build, modernize and deliver complex software.
+      Tell me what you are working on.
+    link: /services/
+    link_text: Explore my services

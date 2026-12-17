@@ -1,0 +1,24 @@
+{%- comment -%}
+  Topic-aware call to action at the end of an article. Picks a topic from the
+  post tags; texts live in _data/<lang>/article_cta.yml.
+{%- endcomment -%}
+{%- assign cta = site.data.article_cta -%}
+{%- assign topic = 'default' -%}
+{%- if page.tags contains 'cmake' -%}
+  {%- assign topic = 'cmake' -%}
+{%- elsif page.tags contains 'ci/cd' or page.tags contains 'cicd' or page.tags contains 'ci' or page.tags contains 'devops' -%}
+  {%- assign topic = 'cicd' -%}
+{%- elsif page.tags contains 'yocto' or page.tags contains 'embedded' or page.tags contains 'embedded-linux' or page.tags contains 'secure-boot' -%}
+  {%- assign topic = 'embedded' -%}
+{%- elsif page.tags contains 'cpp' or page.tags contains 'rust' or page.tags contains 'software-quality' or page.tags contains 'software-testing' or page.tags contains 'ai' -%}
+  {%- assign topic = 'engineering' -%}
+{%- endif -%}
+{%- assign t = cta.topics[topic] -%}
+<aside class="box my-6 service-cta" markdown="0" aria-label="{{ t.heading }}">
+    <h2 class="title is-4">{{ t.heading }}</h2>
+    <p class="mb-4">{{ t.text }}</p>
+    <p>
+        <a class="button is-primary" href="{{ cta.button_link | relative_url }}">{{ cta.button }}</a>
+        <a class="button is-light" href="{{ t.link | relative_url }}">{{ t.link_text }}</a>
+    </p>
+</aside>

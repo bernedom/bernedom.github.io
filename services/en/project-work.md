@@ -1,61 +1,44 @@
 ---
 layout: page
-title: Software Projects
-subtitle: Practical Solutions for Your Development Needs
+title: Software Engineering & Modernization
+subtitle: C++, Rust and embedded Linux for complex, long-lived products
+description: Hands-on C++ and Rust development, software modernization and embedded Linux engineering for complex products in MedTech, industrial and embedded systems. Based in Switzerland.
 lang: en
 permalink: /services/project-work/
 hero_image: /images/coding_hero.png
 image: /images/coding_hero.png
 ---
 
-Do you need hands-on software development power? SoftwareCraft might be the right partner for you.
+Complex software products live for many years. Over time, the codebase gets harder to change, features take longer and the team spends more time working around the code than improving it. I help you get back to a codebase that you can change with confidence, without stopping your product development.
 
-We specialize in delivering practical solutions tailored to your specific needs, whether it's developing new features, optimizing existing code, or integrating modern technologies. Whether it's a small project or a large-scale initiative, we have the expertise to help you succeed.
+I work with companies in medical technology, industrial automation, robotics, embedded systems and measurement, and with anyone else who maintains a complex C++ or Rust product.
 
-### C++ modernization
+## Where I can help
 
-Are you looking to modernize your C++ codebase? I can help you adopt modern C++ standards and practices to improve code
-quality, maintainability, and performance:
+* **Missing capacity or experience.** Senior hands-on development on short notice, working alongside your team.
+* **Technical debt.** Refactoring and incremental modernization of existing systems, in small steps that keep the product shippable.
+* **Modern C++.** Migrating to current language standards, improving structure, testability and maintainability.
+* **Rust.** Introducing Rust into an existing product and developing new components in Rust.
+* **Software architecture.** Reviews, technical leadership and decisions that keep the cost of change low.
+* **Regulated environments.** Development in settings such as MedTech, where traceability and quality processes matter.
 
-* Assess your current software architecture
-* Identify areas for improvement and modernization
-* Implement best practices for software development and delivery
-* Provide training on modern C++ features and techniques
+## Embedded Linux & Yocto
 
-### CMake expertise
+Embedded Linux is the backbone of many modern devices, and building and maintaining it takes specific experience. I support teams with:
 
-CMake is a powerful tool for managing complex build systems, but it can be challenging to master. I can help you
-leverage CMake to improve your build processes and increase your team's productivity:
+* Custom Linux distributions and layers with the Yocto Project
+* Secure boot and encryption of data at rest
+* Over-the-air updates with signed images
+* Per-device provisioning
+* Optimizing images for size and performance
 
-* Train your team on CMake best practices
-* Modernize your build systems
-* Migration from legacy build systems to CMake
-* Review your CMake code and provide actionable feedback
-* Help you set up a modern CMake project structure
-* [CMake Best Practices](/cmake-best-practices) - a comprehensive guide to CMake best practices
+See how this works in practice: [Secure Boot with Yocto](/secure-boot-yocto/) and [Encryption at Rest](/encryption-at-rest/), or have a look at the [Showcase](/showcase/).
 
-### Custom feature development
+## How we can work together
 
-With over 20 years of experience in software development, I can help you design and implement custom features that meet your unique requirements. Whether you need a new application, a specific functionality within an existing system, or integration with third-party services, I have the skills and expertise to deliver high-quality solutions. 
+* A [Software Modernization Assessment](/services/assessments/) to get a risk overview and a roadmap
+* Hands-on development of components, libraries or complete products
+* Temporary support for your team
+* Long-term technical advisory
 
-* Implement standalone products
-* Create components and libraries to integrate in your product
-* Collaborate with your team to ensure seamless integration and delivery
-* Boost your team's delivery power on short notice
-
-### Embedded Linux Solutions
-
-Embedded Linux has become the backbone of many modern devices. But developing and maintaining embedded Linux systems can be complex and time-consuming. We offer expert assistance to help you navigate these challenges and deliver robust embedded software. Our services include:
-
-* Creating custom embedded Linux distributions with Yocto Project
-* Adding security features such as secure boot and disk encryption
-* Over the air (OTA) update mechanisms for embedded devices
-* Moderizing and updating existing embedded Linux systems to the latest standards
-
-Want to know more? Read our articles on how we brought [Secure Boot](/secure-boot-yocto/) and [Data Encryption at Rest](/encryption-at-rest/) to embedded Linux devices using Yocto.
-
-# Ready to take the next step?
-
-Ready to take the next step? Fill out the form below and let’s start the conversation!
-
-{%include contact-form.html %}
+{% include contact-cta.html heading="Let's talk about your codebase" text="Tell me about your product, your team and what is slowing you down." button="Discuss your project" %}

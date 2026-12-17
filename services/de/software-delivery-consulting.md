@@ -1,48 +1,53 @@
 ---
 layout: page
-title: Software Delivery Beratung
-subtitle: Liefern Sie Ihre Software schneller und zuverlässiger
+title: CI/CD & Entwicklerproduktivität
+subtitle: Schnelleres Feedback, reproduzierbare Builds, tiefere Kosten
+description: Design und Optimierung von CI/CD-Pipelines für komplexe Softwareprodukte. Kürzere Pipelines, reproduzierbare Builds und tiefere Infrastrukturkosten auf Basis von Messungen.
 lang: de
 permalink: /services/software-delivery-consulting/
 hero_image: /images/delivery_hero.jpg
 image: /images/delivery_hero.jpg
-
 ---
 
-Haben Sie Schwierigkeiten, Ihre Software rechtzeitig zu veröffentlichen? Stehen Sie vor Herausforderungen mit Ihren Entwicklungsprozessen und ist Ihr
-Release-Zyklus zu lang? Ich kann Ihnen dabei helfen, Engpässe zu identifizieren, Ihre Arbeitsabläufe zu optimieren und Best Practices zu implementieren, um
-eine rechtzeitige und effiziente Software Delivery sicherzustellen:
+Wenn Entwickler auf Builds warten, Pipelines aus unklaren Gründen fehlschlagen und Releases Handarbeit brauchen, zeigen sich die Kosten nicht nur in der Cloud-Rechnung. Sie zeigen sich in langsamerer Entwicklung, verlorenem Fokus und Releases, denen niemand traut.
 
-* Vor-Ort- oder Remote-Beratung
-* Bewertung Ihrer aktuellen Software Delivery Prozesse
-* Identifizierung von Engpässen und Verbesserungsmöglichkeiten
-* Implementierung von Best Practices für Softwareentwicklung und -lieferung
-* Praktische Optimierung von CI/CD-Systemen
-* Unterstützung Ihrer Teams beim Aufbau effektiver Plattformen für Software Delivery
+Ich entwerfe und optimiere CI/CD-Systeme mit Fokus auf drei Dinge, die zusammengehören:
 
-## Platform Engineering
+* **Geschwindigkeit.** Kürzere Feedback-Schleifen, schnellere Builds, effizientes Testen und kürzere Pipeline-Läufe.
+* **Reproduzierbarkeit.** Builds und Releases, die über Umgebungen hinweg vorhersagbar und wiederholbar sind.
+* **Kosteneffizienz.** Weniger unnötige Rechenarbeit, bessere Auslastung der Infrastruktur und tiefere laufende CI/CD-Kosten.
 
-Steigern Sie die Effizienz Ihrer Teams mit Self-Service-Tools und durch die Einführung einer Internal Developer Platform (IDP).
+Schnellere Pipelines und tiefere Kosten sind keine Gegensätze. Arbeit, die nicht gemacht wird, ist meist sowohl schneller als auch günstiger.
 
-* Infrastructure as Code (Terraform, Pulumi, Crossplane) mit GitOps
-* Sichere Multi-Tenancy, Networking, Secrets und SSO teamübergreifend
-* Observability-Stacks (Metriken, Logs, Traces) und SLOs
-* Policy as Code (OPA) und automatisierte Compliance
+## Erst messen
 
-### DevOps Services
+Ich optimiere auf Basis von Messungen, nicht von Annahmen. Je nach Situation betrachten wir:
 
-Übernehmen Sie moderne Delivery-Praktiken und Automatisierung um Software schneller und zuverlässiger auszuliefern.
+* Build- und Pipeline-Dauer
+* Wartezeit der Entwickler
+* Fehlerrate der Pipelines
+* Cache-Trefferquote
+* Rechenminuten und Infrastrukturkosten pro erfolgreichem Build
+* Reproduzierbarkeit von Releases
+* Manuelle Eingriffe pro Release
 
-* CI/CD-Architektur und -Optimierung (GitHub Actions, GitLab CI, Jenkins, Argo CD/Flux)
-* Trunk-basierte Entwicklung, Feature Flags und Progressive Delivery (Canary/Blue-Green)
-* Automatisierte Teststrategie: Unit-, Integrations-, Contract- und End-to-End-Tests
-* Supply Chain Security: SAST/DAST, Dependency Scanning, SBOM, Signierung (SLSA)
-* Environment Management und Infrastruktur-Automatisierung
-* Incident Response, SRE-Praktiken, Runbooks und Postmortems
+## Was mich unterscheidet
 
+CI/CD-Probleme liegen selten nur in der CI-Konfiguration. Langsame Pipelines haben oft ihre Ursache im Build-System, in der Modulstruktur der Anwendung oder in der Organisation der Tests. Ich betrachte die ganze Kette, von der Anwendungsarchitektur über Build-System und Entwicklungsworkflow bis zur Delivery-Infrastruktur, und setze die Verbesserungen auf Wunsch selbst um.
 
-# Interesse an einer Zusammenarbeit?
+## Was ich mache
 
-Nehmen Sie Kontakt auf, um zu besprechen, wie ich Ihnen dabei helfen kann, Ihre Software Delivery Prozesse zu verbessern und schnellere, zuverlässigere Releases zu erreichen.
+* Entwurf und Umsetzung von CI/CD-Pipelines
+* Analyse und Optimierung bestehender Pipelines, inklusive Caching und Parallelisierung
+* Artefaktbasiertes CI, um redundante Arbeit zu vermeiden, siehe [Faster build times with artifact based CI](/artifact-based-ci/) (Englisch)
+* Reproduzierbare Builds und Releases
+* Automatisierung repetitiver Engineering-Aufgaben
+* Delivery für Embedded-Geräte, siehe [Speeding up embedded delivery](/speeding-up-embedded-delivery/) (Englisch)
 
-{%include contact-form.html %}
+## Wie wir zusammenarbeiten können
+
+* Ein [CI/CD Performance & Cost Assessment](/services/assessments/#cicd-assessment) mit einer priorisierten Optimierungs-Roadmap
+* Praktische Umsetzung der Roadmap
+* Coaching und [Workshops](/services/workshops/) zu Pipeline-Design für Ihr Team
+
+{% include contact-cta.html heading="Schneller, günstiger und zuverlässiger liefern?" text="Erzählen Sie mir von Ihren Pipelines und davon, was am meisten wehtut." button="Projekt besprechen" %}

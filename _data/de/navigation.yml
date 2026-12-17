@@ -1,13 +1,21 @@
 - name: Dienstleistungen
   link: /services/
   dropdown:
-    - name: Software Delivery Beratung
-      link: /services/software-delivery-consulting/
-    - name: Workshops
-      link: /services/workshops/
-    - name: Softwareprojekte
+    - name: Übersicht
+      link: /services/
+    - name: Softwareentwicklung & Modernisierung
       link: /services/project-work/
-- name: Blog (Englisch)
+    - name: Build-Systeme & CMake
+      link: /services/cmake-expertise/
+    - name: CI/CD & Entwicklerproduktivität
+      link: /services/software-delivery-consulting/
+    - name: Beratung, Coaching & Training
+      link: /services/workshops/
+    - name: Assessments
+      link: /services/assessments/
+- name: Showcase
+  link: /showcase/
+- name: Artikel (Englisch)
   link: /blog/
   dropdown:
     - name: Alle Artikel
@@ -16,14 +24,12 @@
       link: /search/
 - name: CMake Best Practices
   link: /cmake-best-practices/
-- name: Showcase
-  link: /showcase/
 - name: Über mich
   link: /about/
   dropdown:
     - name: Über SoftwareCraft
-      link: /about
-    - name: Kontakt
-      link: /about/contact
+      link: /about/
     - name: Datenschutz-Bestimmungen
       link: /about/privacy
+- name: Kontakt
+  link: /about/contact

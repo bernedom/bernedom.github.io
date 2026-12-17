@@ -1,8 +1,8 @@
 ---
 layout: page
 title: Services
-subtitle: Your road to efficient software delivery
-callouts: service_callouts
+subtitle: Engineering, build systems and delivery for complex software products
+description: Software engineering, C++ and Rust, CMake build systems, CI/CD optimization and technical consulting for teams that build complex, long-lived software.
 permalink: /services/
 lang: en
 hero_image: /images/services_hero.jpg
@@ -10,26 +10,26 @@ hero_darken: true
 image: /images/services_hero.jpg
 ---
 
-# Unlock Your Team's Potential with Expert Services
+I help engineering teams build better software and deliver it faster, more reliably and at lower cost. The four areas below complement each other, because the code, the build system and the delivery pipeline determine your productivity together.
 
-At SoftwareCraft, I offer tailored services to help you streamline your software delivery, enhance your team's skills, and modernize your development processes. Whether you're looking for consulting, training, or hands-on project work, I can provide the expertise you need to succeed.
+## [Software Engineering & Modernization](/services/project-work/)
 
-## [Software Delivery Consulting](/services/software-delivery-consulting/)
+Modern C++, Rust and embedded Linux. Hands-on development, refactoring and reduction of technical debt for complex, long-lived products, also in regulated environments such as MedTech.
 
-Struggling with long release cycles or inefficient workflows? I can help you identify bottlenecks, optimize your processes, and implement best practices to deliver software faster and more reliably. From CI/CD improvements to workflow assessments, I provide actionable solutions to boost your delivery efficiency.
+## [Build Systems & CMake](/services/cmake-expertise/)
 
-## [C++ and CMake Expertise](/services/cmake-expertise/)
+Maintainable, fast and reproducible builds. Modernization of legacy build systems, dependency management and cross-platform development, from the author of [CMake Best Practices](/cmake-best-practices/).
 
-Master CMake with guidance from the author of [CMake Best Practices](/cmake-best-practices). I offer training, code reviews, and hands-on support to help your team build modern, efficient, and maintainable CMake projects. Whether you're migrating from legacy systems or optimizing existing setups, I can help.
+## [CI/CD & Developer Productivity](/services/software-delivery-consulting/)
 
-## [Workshops & Trainings](/services/workshops/)
+Shorter feedback loops, fewer wasted compute minutes and releases that need less manual effort. Optimization based on measurements, not assumptions.
 
-Empower your team with hands-on workshops tailored to your needs. Topics include CMake, lean software delivery, and modern development practices. From short sessions to multi-day workshops, I ensure your team gains practical, real-world skills.
+## [Consulting, Coaching & Training](/services/workshops/)
 
-## [Project Work](/services/project-work/)
+Architecture reviews, technical assessments, team coaching and workshops, so that the knowledge stays with your team.
 
-Need extra development power? I specialize in delivering practical solutions, from modernizing C++ codebases, over embedded Linux solutions to implementing custom features and optimizing build systems. Whether it's a small task or a large-scale initiative, I can help you achieve your goals.
+## Start small
 
----
+You do not need a large project to get started. The [assessments](/services/assessments/) are focused, clearly scoped entry points: you receive prioritized findings and a roadmap, and you decide how to continue. Beyond that I work in project-based consulting, hands-on development mandates, temporary team support or as a long-term technical advisor.
 
-Ready to take the next step? [Contact me](/contact) today to discuss how I can help you elevate your software delivery
+{% include contact-cta.html heading="Not sure which service fits?" text="Describe your situation in a few sentences. I will tell you honestly whether and how I can help." button="Discuss your project" %}

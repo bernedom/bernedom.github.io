@@ -1,26 +1,34 @@
 ---
 layout: page
-title: CMake-Expertise
-subtitle: CMake für effiziente Build-Systeme meistern
+title: Build-Systeme & CMake
+subtitle: Wartbare, schnelle und reproduzierbare Builds
+description: CMake-Beratung und Modernisierung von Build-Systemen für C++-Projekte. Abhängigkeitsmanagement, Build-Performance und reproduzierbare Builds, vom Autor von CMake Best Practices.
 lang: de
 permalink: /services/cmake-expertise/
 hero_image: /images/coding_hero.png
 image: /images/cmake-logo.png
 ---
 
+Ein Build-System sollte unsichtbar sein. Ist es das nicht, verlieren Entwickler Zeit, Builds unterscheiden sich zwischen Rechnern, und niemand will die Build-Dateien mehr anfassen. Ich helfe Ihnen, diese Situation durch eine Build-Architektur zu ersetzen, die Ihr Team versteht und pflegen kann.
 
-CMake ist ein mächtiges Werkzeug für die Verwaltung komplexer Build-Systeme, kann aber schwierig zu meistern sein. Ich kann Ihnen dabei helfen,
-CMake zu nutzen, um Ihre Build-Prozesse zu verbessern und die Produktivität Ihres Teams zu steigern:
+Ich bin Autor von [CMake Best Practices](/cmake-best-practices/) und habe mit CMake an Produkten von Embedded-Geräten bis zu grossen plattformübergreifenden Anwendungen gearbeitet.
 
-* Schulung Ihres Teams in CMake Best Practices
-* Modernisierung Ihrer Build-Systeme
-* Migration von Legacy-Build-Systemen zu CMake
-* Überprüfung Ihres CMake-Codes und umsetzbare Rückmeldungen
-* Hilfe beim Aufbau einer modernen CMake-Projektstruktur
-* [CMake Best Practices](/cmake-best-practices) - ein umfassender Leitfaden für CMake Best Practices
+## Wo ich helfen kann
 
-# Bereit für den nächsten Schritt?
+* **Legacy-Build-Systeme.** Modernisierung gewachsenen CMake-Codes und Migration von anderen Build-Systemen zu CMake.
+* **Build-Performance.** Herausfinden, wo die Build-Zeit wirklich verloren geht, und sie entfernen.
+* **Abhängigkeitsmanagement.** Bibliotheken von Drittanbietern in den Griff bekommen, zum Beispiel mit Conan oder CMake Dependency Providern.
+* **Plattformübergreifende Entwicklung.** Konsistente Builds für Desktop-, Embedded- und Mobile-Ziele.
+* **Reproduzierbare Builds.** Gleiche Eingaben führen in jeder Umgebung zu gleichen Ergebnissen.
+* **Wartbare Struktur.** Presets, Bibliotheken und Projektaufbau, die mit Ihrer Codebasis mitwachsen.
 
-Bereit für den nächsten Schritt? Füllen Sie das Formular aus und wir kommen ins Gespräch!
+## Wie wir zusammenarbeiten können
 
-{%include contact-form.html %}
+* Ein [CMake & Build System Health Check](/services/assessments/#build-health-check) mit priorisierten Erkenntnissen und Empfehlungen
+* Praktische Umsetzung der Verbesserungen
+* Code-Reviews Ihres CMake-Codes
+* [Workshops](/services/workshops/) für Ihr Team zu modernem CMake und Build-System-Architektur
+
+Build-Systeme sind ein Teil der Delivery-Kette. Siehe auch [CI/CD & Entwicklerproduktivität](/services/software-delivery-consulting/).
+
+{% include contact-cta.html heading="Bremst Ihr Build-System Sie aus?" text="Beschreiben Sie Ihr Setup, und ich sage Ihnen, wo ich anfangen würde." button="Projekt besprechen" %}

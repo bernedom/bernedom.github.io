@@ -1,0 +1,4 @@
+# Shown as a discreet line on the homepage and the contact page.
+# Set show: true and adjust the text when you want to announce availability.
+show: false
+text: "Currently taking on new engagements. Capacity from February 2027."

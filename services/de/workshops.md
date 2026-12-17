@@ -1,39 +1,41 @@
 ---
 layout: page
-title: Workshops & Trainings
-subtitle: Praxisnahe Workshops zur Stärkung der Kompetenzen Ihres Teams
+title: Beratung, Coaching & Training
+subtitle: Spezialwissen, das in Ihrem Team bleibt
+description: Technische Beratung, Architektur-Reviews, Team-Coaching und Workshops zu CMake, modernem C++, Rust, reproduzierbaren Builds und CI/CD.
 lang: de
 permalink: /services/workshops/
 hero_image: /images/workshops_hero.jpg
 image: /images/workshops_hero.jpg
 ---
 
-In den vergangenen Jahren habe ich zahlreiche Workshops und Trainings durchgeführt, um Teams dabei zu unterstützen, ihre Software Delivery Prozesse und CMake-Kenntnisse zu verbessern. 
+Verbesserungen halten, wenn das Team sie versteht. Neben der eigenen Umsetzung helfe ich Ihrem Team, das Wissen aufzubauen, um sie zu pflegen und weiterzuentwickeln.
 
-Alle Workshops können individuell auf die Bedürfnisse Ihres Teams zugeschnitten werden – von kurzen 2-Stunden-Sessions bis hin zu ganztägigen oder mehrtägigen Workshops. Hier sind einige der Workshops, die ich anbiete:
+## Beratung
 
-# Lean Software Delivery Workshops
+* Technische Assessments von Codebasen, Build-Systemen und CI/CD, siehe [Assessments](/services/assessments/)
+* Software-Architektur-Reviews
+* Praktische Umsetzung der empfohlenen Verbesserungen
+* Regelmässige technische Begleitung
 
-* Value Stream Mapping – Engpässe im Software Delivery Prozess identifizieren
-* Backlog-Management – Arbeit effektiv priorisieren und verwalten
-* Effiziente Entscheidungen – Techniken für bessere und schnellere Entscheidungen
-* Kontinuierliche Verbesserung – Eine Kultur der kontinuierlichen Verbesserung im Team fördern
-* *... und weitere Themen nach Bedarf Ihres Teams*
+## Coaching
 
-# CMake-Workshops
+* Pairing mit Ihren Entwicklern an echten Aufgaben in Ihrer Codebasis
+* Verbesserung von Entwicklungspraktiken und Entwicklerproduktivität
+* Einführung von modernem C++ oder Rust in Teams mit bestehendem Code
 
-Als Autor von [CMake Best Practices](/cmake-best-practices) biete ich praxisnahe Workshops an, um Ihr Team im Umgang mit CMake zu schulen. Diese Workshops sind interaktiv gestaltet und vermitteln echte praktische Fähigkeiten:
+## Workshops und Schulungen
 
-* Einführung in CMake
-* Fortgeschrittene CMake-Techniken
-* Best Practices für die Struktur grosser CMake-Projekte
-* CMake für Tests und Continuous Integration
-* Eigene CMake-Module und Skripte
-* *... und weitere Themen nach Bedarf Ihres Teams*
+Alle Workshops sind auf Ihr Team und Ihre Codebasis zugeschnitten, von wenigen Stunden bis zu mehreren Tagen:
 
-# Bereit für den nächsten Schritt?
+* Modernes CMake und Build-System-Architektur
+* Best Practices für grosse CMake-Projektstrukturen
+* CMake für Testing und Continuous Integration
+* Reproduzierbare Builds
+* Design und Optimierung von CI/CD-Pipelines
+* Modernes C++
+* Rust
 
-Bereit für den nächsten Schritt? Füllen Sie das Formular aus und wir kommen ins Gespräch!
+Die CMake-Workshops basieren auf meinem Buch [CMake Best Practices](/cmake-best-practices/).
 
-{%include contact-form.html %}
-
+{% include contact-cta.html heading="Workshop oder Review geplant?" text="Erzählen Sie mir von Ihrem Team und Ihren Zielen, und ich schlage ein Format vor." button="Projekt besprechen" %}

@@ -1,31 +1,38 @@
 style: is-light
 height: is-medium
 items:
-  - title: Software Delivery Consulting
-    subtitle: Speed up your release cycles
-    icon: fa-rocket
+  - title: Software Engineering & Modernization
+    subtitle: C++, Rust, embedded Linux
+    icon: fa-code
     description: >
-      on-site or remote consulting to assess your current software delivery processes, identify bottlenecks and areas for improvement, implement best practices for software development and delivery.
+      Hands-on development and modernization of complex, long-lived software products.
 
-    call_to_action_name: Read more
-    call_to_action_link: /services/software-delivery-consulting/
-
-  - title: Project Work
-    subtitle: Tailored Solutions for Your Development Needs
-    icon: fa-wrench
-    description: >
-      Custom solution development, CMake expertise, C++ modernization, Embedded Linux and more.
-
-    call_to_action_name: Read more
+    call_to_action_name: See how I work on code
     call_to_action_link: /services/project-work/
 
-  - title: Workshops and Training
-    subtitle:
-
-    icon: fa-gear
-    icon_brand: false
+  - title: Build Systems & CMake
+    subtitle: Maintainable, reproducible builds
+    icon: fa-wrench
     description: >
-      Modern C++, Lean Software Delivery, CMake Best Practices and more
+      Modernize fragile build systems and get dependencies under control.
 
-    call_to_action_name: Read more
+    call_to_action_name: Improve your build system
+    call_to_action_link: /services/cmake-expertise/
+
+  - title: CI/CD & Developer Productivity
+    subtitle: Faster, cheaper, reproducible delivery
+    icon: fa-rocket
+    description: >
+      Shorter feedback loops, lower infrastructure costs and releases you can rely on.
+
+    call_to_action_name: Speed up your delivery
+    call_to_action_link: /services/software-delivery-consulting/
+
+  - title: Consulting, Coaching & Training
+    subtitle: Knowledge that stays in your team
+    icon: fa-chalkboard-teacher
+    description: >
+      Architecture reviews, assessments, coaching and tailored workshops.
+
+    call_to_action_name: Plan a workshop or review
     call_to_action_link: /services/workshops/

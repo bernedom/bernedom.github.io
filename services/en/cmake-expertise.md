@@ -1,26 +1,34 @@
 ---
 layout: page
-title: CMake Expertise
-subtitle: Master CMake for efficient build systems
+title: Build Systems & CMake
+subtitle: Maintainable, fast and reproducible builds
+description: CMake consulting and build system modernization for C++ projects. Dependency management, build performance and reproducible builds, from the author of CMake Best Practices.
 lang: en
 permalink: /services/cmake-expertise/
 hero_image: /images/coding_hero.png
 image: /images/cmake-logo.png
 ---
 
+A build system should be invisible. When it is not, developers lose time, builds differ between machines and nobody wants to touch the build files anymore. I help you replace that situation with a build architecture that your team understands and can maintain.
 
-CMake is a powerful tool for managing complex build systems, but it can be challenging to master. I can help you
-leverage CMake to improve your build processes and increase your team's productivity:
+I am the author of [CMake Best Practices](/cmake-best-practices/) and have worked with CMake on products ranging from embedded devices to large cross-platform applications.
 
-* Train your team on CMake best practices
-* Modernize your build systems
-* Migration from legacy build systems to CMake
-* Review your CMake code and provide actionable feedback
-* Help you set up a modern CMake project structure
-* [CMake Best Practices](/cmake-best-practices) - a comprehensive guide to CMake best practices
+## Where I can help
 
-# Interested in working together?
+* **Legacy build systems.** Modernizing grown CMake code and migrating from other build systems to CMake.
+* **Build performance.** Finding out where build time is really spent and removing it.
+* **Dependency management.** Getting third-party libraries under control, for example with Conan or CMake dependency providers.
+* **Cross-platform development.** Consistent builds for desktop, embedded and mobile targets.
+* **Reproducible builds.** The same inputs lead to the same outputs in every environment.
+* **Maintainable structure.** Presets, libraries and project layout that scale with your codebase.
 
-Get in touch to discuss how I can help you improve your CMake skills and build systems.
+## How we can work together
 
-{%include contact-form.html %}
+* A [CMake & Build System Health Check](/services/assessments/#build-health-check) with prioritized findings and recommendations
+* Hands-on implementation of the improvements
+* Code reviews of your CMake code
+* [Workshops](/services/workshops/) for your team on modern CMake and build system architecture
+
+Build systems are one part of the delivery chain. See also [CI/CD & Developer Productivity](/services/software-delivery-consulting/).
+
+{% include contact-cta.html heading="Is your build system holding you back?" text="Describe your setup and I will tell you where I would start." button="Discuss your project" %}

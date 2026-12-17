@@ -1,1 +1,23 @@
 {% include plausible.html %}
+{% I18n_Headers %}
+{% if page.url == '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "SoftwareCraft GmbH",
+  "url": "https://softwarecraft.ch/",
+  "description": "{{ page.description | escape }}",
+  "email": "info@softwarecraft.ch",
+  "telephone": "+41 78 859 97 70",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Fabrikstrasse 11",
+    "postalCode": "8180",
+    "addressLocality": "Bülach",
+    "addressCountry": "CH"
+  },
+  "founder": { "@type": "Person", "name": "Dominik Berner", "sameAs": "{{ site.social.linkedin }}" }
+}
+</script>
+{% endif %}

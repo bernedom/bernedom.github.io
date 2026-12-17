@@ -1,31 +1,38 @@
 style: is-light
 height: is-medium
 items:
-  - title: Software Delivery Beratung
-    subtitle: Beschleunigen Sie Ihre Release-Zyklen
-    icon: fa-rocket
+  - title: Softwareentwicklung & Modernisierung
+    subtitle: C++, Rust, Embedded Linux
+    icon: fa-code
     description: >
-      Beratung vor Ort oder remote, um Ihre aktuellen Software Delivery-Prozesse zu analysieren, Engpässe und Verbesserungsmöglichkeiten zu identifizieren sowie Best Practices für Softwareentwicklung und -auslieferung zu implementieren.
+      Praktische Entwicklung und Modernisierung komplexer, langlebiger Softwareprodukte.
 
-    call_to_action_name: Mehr erfahren
-    call_to_action_link: /services/software-delivery-consulting/
-
-  - title: Projektarbeit
-    subtitle: Massgeschneiderte Lösungen für Ihre Entwicklungsanforderungen
-    icon: fa-wrench
-    description: >
-      Individuelle Lösungsentwicklung, CMake-Expertise, C++-Modernisierung, Embedded Linux und mehr.
-
-    call_to_action_name: Mehr erfahren
+    call_to_action_name: So arbeite ich am Code
     call_to_action_link: /services/project-work/
 
-  - title: Workshops und Schulungen
-    subtitle:
-
-    icon: fa-gear
-    icon_brand: false
+  - title: Build-Systeme & CMake
+    subtitle: Wartbare, reproduzierbare Builds
+    icon: fa-wrench
     description: >
-      Modernes C++, Lean Software Delivery, CMake Best Practices und mehr
+      Fragile Build-Systeme modernisieren und Abhängigkeiten in den Griff bekommen.
 
-    call_to_action_name: Mehr erfahren
+    call_to_action_name: Build-System verbessern
+    call_to_action_link: /services/cmake-expertise/
+
+  - title: CI/CD & Entwicklerproduktivität
+    subtitle: Schneller, günstiger, reproduzierbar liefern
+    icon: fa-rocket
+    description: >
+      Kürzere Feedback-Schleifen, tiefere Infrastrukturkosten und Releases, auf die Verlass ist.
+
+    call_to_action_name: Delivery beschleunigen
+    call_to_action_link: /services/software-delivery-consulting/
+
+  - title: Beratung, Coaching & Training
+    subtitle: Wissen, das im Team bleibt
+    icon: fa-chalkboard-teacher
+    description: >
+      Architektur-Reviews, Assessments, Coaching und massgeschneiderte Workshops.
+
+    call_to_action_name: Workshop oder Review planen
     call_to_action_link: /services/workshops/

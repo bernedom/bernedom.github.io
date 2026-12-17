@@ -1,0 +1,6 @@
+<section class="box my-6" markdown="0">
+    <h2 class="title is-4">{{ include.heading }}</h2>
+    <p class="mb-4">{{ include.text }}</p>
+    <a class="button is-primary" href="{{ '/about/contact' | relative_url }}">{{ include.button }}</a>
+    {% include availability.html %}
+</section>
