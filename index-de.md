@@ -1,12 +1,13 @@
 ---
 title: Bessere Software. Schneller geliefert.
-subtitle: Wir helfen Engineering-Teams, komplexe C++- und Rust-Software zu entwickeln, zu modernisieren und auszuliefern, vom Code über das Build-System bis zur CI-Pipeline.
+subtitle: Wir helfen Engineering-Teams, komplexe C++- und Rust-Software zu entwickeln, zu modernisieren und auszuliefern.
 description: Unabhängige Software-Engineering-Beratung in der Schweiz. C++, Rust, Embedded Linux, CMake und CI/CD für Teams, die komplexe, langlebige Softwareprodukte entwickeln.
 layout: page
 permalink: /
 lang: de
 hero_image: /images/title_hero.jpg
 hero_darken: true
+hero_height: is-medium home-hero
 hero_link: /about/contact
 hero_link_text: Projekt besprechen
 ---

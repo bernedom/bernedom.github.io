@@ -1,12 +1,13 @@
 ---
 title: Build better software. Deliver it faster.
-subtitle: We help engineering teams build, modernize and deliver complex C++ and Rust software, from the codebase to the build system to the CI pipeline.
+subtitle: We help engineering teams build, modernize and deliver complex C++ and Rust software.
 description: Independent software engineering consultancy in Switzerland. C++, Rust, embedded Linux, CMake and CI/CD for teams that build complex, long-lived software products.
 layout: page
 permalink: /
 lang: en
 hero_image: /images/title_hero.jpg
 hero_darken: true
+hero_height: is-medium home-hero
 hero_link: /about/contact
 hero_link_text: Discuss your project
 ---

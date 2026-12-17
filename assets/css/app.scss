@@ -136,3 +136,11 @@
     color: var(--bulma-text);
   }
 }
+// Start page: slightly less vertical padding than the default "is-medium" hero
+// on desktop. Mobile keeps the theme default.
+@media screen and (min-width: 769px) {
+  .hero.home-hero .hero-body {
+    padding-top: 7.5rem;
+    padding-bottom: 7.5rem;
+  }
+}
