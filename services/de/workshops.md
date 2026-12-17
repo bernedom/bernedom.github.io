@@ -9,7 +9,7 @@ hero_image: /images/workshops_hero.jpg
 image: /images/workshops_hero.jpg
 ---
 
-Verbesserungen halten, wenn das Team sie versteht. Neben der eigenen Umsetzung helfe ich Ihrem Team, das Wissen aufzubauen, um sie zu pflegen und weiterzuentwickeln.
+Verbesserungen halten, wenn das Team sie versteht. Neben der eigenen Umsetzung helfen wir Ihrem Team, das Wissen aufzubauen, um sie zu pflegen und weiterzuentwickeln.
 
 ## Beratung
 
@@ -36,6 +36,6 @@ Alle Workshops sind auf Ihr Team und Ihre Codebasis zugeschnitten, von wenigen S
 * Modernes C++
 * Rust
 
-Die CMake-Workshops basieren auf meinem Buch [CMake Best Practices](/cmake-best-practices/).
+Die CMake-Workshops basieren auf dem Buch [CMake Best Practices](/cmake-best-practices/).
 
-{% include contact-cta.html heading="Workshop oder Review geplant?" text="Erzählen Sie mir von Ihrem Team und Ihren Zielen, und ich schlage ein Format vor." button="Projekt besprechen" %}
+{% include contact-cta.html heading="Workshop oder Review geplant?" text="Erzählen Sie uns von Ihrem Team und Ihren Zielen, und wir schlagen ein Format vor." button="Projekt besprechen" %}

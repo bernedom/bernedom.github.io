@@ -9,11 +9,11 @@ hero_image: /images/coding_hero.png
 image: /images/coding_hero.png
 ---
 
-Complex software products live for many years. Over time, the codebase gets harder to change, features take longer and the team spends more time working around the code than improving it. I help you get back to a codebase that you can change with confidence, without stopping your product development.
+Complex software products live for many years. Over time, the codebase gets harder to change, features take longer and the team spends more time working around the code than improving it. We help you get back to a codebase that you can change with confidence, without stopping your product development.
 
-I work with companies in medical technology, industrial automation, robotics, embedded systems and measurement, and with anyone else who maintains a complex C++ or Rust product.
+We work with companies in medical technology, industrial automation, robotics, embedded systems and measurement, and with anyone else who maintains a complex C++ or Rust product.
 
-## Where I can help
+## Where we can help
 
 * **Missing capacity or experience.** Senior hands-on development on short notice, working alongside your team.
 * **Technical debt.** Refactoring and incremental modernization of existing systems, in small steps that keep the product shippable.
@@ -24,7 +24,7 @@ I work with companies in medical technology, industrial automation, robotics, em
 
 ## Embedded Linux & Yocto
 
-Embedded Linux is the backbone of many modern devices, and building and maintaining it takes specific experience. I support teams with:
+Embedded Linux is the backbone of many modern devices, and building and maintaining it takes specific experience. We support teams with:
 
 * Custom Linux distributions and layers with the Yocto Project
 * Secure boot and encryption of data at rest
@@ -41,4 +41,4 @@ See how this works in practice: [Secure Boot with Yocto](/secure-boot-yocto/) an
 * Temporary support for your team
 * Long-term technical advisory
 
-{% include contact-cta.html heading="Let's talk about your codebase" text="Tell me about your product, your team and what is slowing you down." button="Discuss your project" %}
+{% include contact-cta.html heading="Let's talk about your codebase" text="Tell us about your product, your team and what is slowing you down." button="Discuss your project" %}

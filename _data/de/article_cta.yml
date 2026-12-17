@@ -4,7 +4,7 @@ topics:
   cmake:
     heading: Bremst Ihr Build-System Ihr Team?
     text: >
-      Ich modernisiere CMake-basierte Build-Systeme und helfe Teams, Abhängigkeiten,
+      Wir modernisieren CMake-basierte Build-Systeme und helfe Teams, Abhängigkeiten,
       Presets und plattformübergreifende Builds in den Griff zu bekommen. Ein
       CMake & Build System Health Check ist ein risikoarmer Einstieg.
     link: /services/cmake-expertise/
@@ -12,7 +12,7 @@ topics:
   cicd:
     heading: Langsame oder teure Pipelines?
     text: >
-      Ich analysiere CI/CD-Pipelines auf Basis von Messungen und arbeite an kürzeren
+      Wir analysieren CI/CD-Pipelines auf Basis von Messungen und arbeiten an kürzeren
       Feedback-Schleifen, reproduzierbaren Builds und tieferen Infrastrukturkosten.
     link: /services/software-delivery-consulting/
     link_text: CI/CD & Entwicklerproduktivität
@@ -20,20 +20,20 @@ topics:
     heading: Sie entwickeln ein Embedded-Linux-Produkt?
     text: >
       Von Yocto-Layern über Secure Boot und Verschlüsselung bis zu signierten
-      OTA-Updates: Ich unterstütze Teams beim Bauen und Warten von Embedded-Geräten.
+      OTA-Updates: Wir unterstützen Teams beim Bauen und Warten von Embedded-Geräten.
     link: /services/project-work/
     link_text: Softwareentwicklung & Modernisierung
   engineering:
     heading: Komplexe Codebasis, zu wenig Kapazität?
     text: >
-      Ich arbeite praktisch mit C++- und Rust-Teams an Modernisierung, Refactoring
+      Wir arbeiten praktisch mit C++- und Rust-Teams an Modernisierung, Refactoring
       und der Entwicklung langlebiger Softwareprodukte.
     link: /services/project-work/
     link_text: Softwareentwicklung & Modernisierung
   default:
     heading: Haben Sie eine ähnliche Herausforderung im Team?
     text: >
-      Ich helfe Engineering-Teams, komplexe Software zu entwickeln, zu modernisieren
-      und auszuliefern. Erzählen Sie mir, woran Sie arbeiten.
+      Wir helfen Engineering-Teams, komplexe Software zu entwickeln, zu modernisieren
+      und auszuliefern. Erzählen Sie uns, woran Sie arbeiten.
     link: /services/
-    link_text: Meine Leistungen
+    link_text: Unsere Leistungen

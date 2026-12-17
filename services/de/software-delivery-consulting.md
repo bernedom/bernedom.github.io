@@ -11,7 +11,7 @@ image: /images/delivery_hero.jpg
 
 Wenn Entwickler auf Builds warten, Pipelines aus unklaren Gründen fehlschlagen und Releases Handarbeit brauchen, zeigen sich die Kosten nicht nur in der Cloud-Rechnung. Sie zeigen sich in langsamerer Entwicklung, verlorenem Fokus und Releases, denen niemand traut.
 
-Ich entwerfe und optimiere CI/CD-Systeme mit Fokus auf drei Dinge, die zusammengehören:
+Wir entwerfen und optimieren CI/CD-Systeme mit Fokus auf drei Dinge, die zusammengehören:
 
 * **Geschwindigkeit.** Kürzere Feedback-Schleifen, schnellere Builds, effizientes Testen und kürzere Pipeline-Läufe.
 * **Reproduzierbarkeit.** Builds und Releases, die über Umgebungen hinweg vorhersagbar und wiederholbar sind.
@@ -21,7 +21,7 @@ Schnellere Pipelines und tiefere Kosten sind keine Gegensätze. Arbeit, die nich
 
 ## Erst messen
 
-Ich optimiere auf Basis von Messungen, nicht von Annahmen. Je nach Situation betrachten wir:
+Wir optimieren auf Basis von Messungen, nicht von Annahmen. Je nach Situation betrachten wir:
 
 * Build- und Pipeline-Dauer
 * Wartezeit der Entwickler
@@ -31,11 +31,11 @@ Ich optimiere auf Basis von Messungen, nicht von Annahmen. Je nach Situation bet
 * Reproduzierbarkeit von Releases
 * Manuelle Eingriffe pro Release
 
-## Was mich unterscheidet
+## Was uns unterscheidet
 
-CI/CD-Probleme liegen selten nur in der CI-Konfiguration. Langsame Pipelines haben oft ihre Ursache im Build-System, in der Modulstruktur der Anwendung oder in der Organisation der Tests. Ich betrachte die ganze Kette, von der Anwendungsarchitektur über Build-System und Entwicklungsworkflow bis zur Delivery-Infrastruktur, und setze die Verbesserungen auf Wunsch selbst um.
+CI/CD-Probleme liegen selten nur in der CI-Konfiguration. Langsame Pipelines haben oft ihre Ursache im Build-System, in der Modulstruktur der Anwendung oder in der Organisation der Tests. Wir betrachten die ganze Kette, von der Anwendungsarchitektur über Build-System und Entwicklungsworkflow bis zur Delivery-Infrastruktur, und setzen die Verbesserungen auf Wunsch selbst um.
 
-## Was ich mache
+## Was wir machen
 
 * Entwurf und Umsetzung von CI/CD-Pipelines
 * Analyse und Optimierung bestehender Pipelines, inklusive Caching und Parallelisierung
@@ -50,4 +50,4 @@ CI/CD-Probleme liegen selten nur in der CI-Konfiguration. Langsame Pipelines hab
 * Praktische Umsetzung der Roadmap
 * Coaching und [Workshops](/services/workshops/) zu Pipeline-Design für Ihr Team
 
-{% include contact-cta.html heading="Schneller, günstiger und zuverlässiger liefern?" text="Erzählen Sie mir von Ihren Pipelines und davon, was am meisten wehtut." button="Projekt besprechen" %}
+{% include contact-cta.html heading="Schneller, günstiger und zuverlässiger liefern?" text="Erzählen Sie uns von Ihren Pipelines und davon, was am meisten wehtut." button="Projekt besprechen" %}

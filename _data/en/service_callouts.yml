@@ -7,7 +7,7 @@ items:
     description: >
       Hands-on development and modernization of complex, long-lived software products.
 
-    call_to_action_name: See how I work on code
+    call_to_action_name: See how we work on code
     call_to_action_link: /services/project-work/
 
   - title: Build Systems & CMake

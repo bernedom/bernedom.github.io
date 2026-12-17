@@ -9,11 +9,11 @@ hero_image: /images/coding_hero.png
 image: /images/coding_hero.png
 ---
 
-Komplexe Softwareprodukte leben viele Jahre. Mit der Zeit wird die Codebasis schwerer änderbar, Features dauern länger, und das Team verbringt mehr Zeit damit, den Code zu umgehen, als ihn zu verbessern. Ich helfe Ihnen, wieder zu einer Codebasis zu kommen, die Sie mit Vertrauen ändern können, ohne Ihre Produktentwicklung anzuhalten.
+Komplexe Softwareprodukte leben viele Jahre. Mit der Zeit wird die Codebasis schwerer änderbar, Features dauern länger, und das Team verbringt mehr Zeit damit, den Code zu umgehen, als ihn zu verbessern. Wir helfen Ihnen, wieder zu einer Codebasis zu kommen, die Sie mit Vertrauen ändern können, ohne Ihre Produktentwicklung anzuhalten.
 
-Ich arbeite mit Unternehmen aus Medizintechnik, Industrieautomation, Robotik, Embedded-Systemen und Messtechnik, und mit allen, die ein komplexes C++- oder Rust-Produkt pflegen.
+Wir arbeiten mit Unternehmen aus Medizintechnik, Industrieautomation, Robotik, Embedded-Systemen und Messtechnik, und mit allen, die ein komplexes C++- oder Rust-Produkt pflegen.
 
-## Wo ich helfen kann
+## Wo wir helfen können
 
 * **Fehlende Kapazität oder Erfahrung.** Erfahrene, praktische Entwicklung kurzfristig, an der Seite Ihres Teams.
 * **Technische Schulden.** Refactoring und schrittweise Modernisierung bestehender Systeme, in kleinen Schritten, die das Produkt auslieferbar halten.
@@ -24,7 +24,7 @@ Ich arbeite mit Unternehmen aus Medizintechnik, Industrieautomation, Robotik, Em
 
 ## Embedded Linux & Yocto
 
-Embedded Linux ist das Rückgrat vieler moderner Geräte, und Aufbau und Wartung erfordern spezifische Erfahrung. Ich unterstütze Teams bei:
+Embedded Linux ist das Rückgrat vieler moderner Geräte, und Aufbau und Wartung erfordern spezifische Erfahrung. Wir unterstützen Teams bei:
 
 * Eigenen Linux-Distributionen und Layern mit dem Yocto Project
 * Secure Boot und Verschlüsselung ruhender Daten
@@ -41,4 +41,4 @@ So sieht das in der Praxis aus (Artikel auf Englisch): [Secure Boot mit Yocto](/
 * Temporäre Unterstützung für Ihr Team
 * Langfristige technische Begleitung
 
-{% include contact-cta.html heading="Sprechen wir über Ihre Codebasis" text="Erzählen Sie mir von Ihrem Produkt, Ihrem Team und davon, was Sie bremst." button="Projekt besprechen" %}
+{% include contact-cta.html heading="Sprechen wir über Ihre Codebasis" text="Erzählen Sie uns von Ihrem Produkt, Ihrem Team und davon, was Sie bremst." button="Projekt besprechen" %}

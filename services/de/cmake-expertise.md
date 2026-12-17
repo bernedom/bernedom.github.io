@@ -9,11 +9,11 @@ hero_image: /images/coding_hero.png
 image: /images/cmake-logo.png
 ---
 
-Ein Build-System sollte unsichtbar sein. Ist es das nicht, verlieren Entwickler Zeit, Builds unterscheiden sich zwischen Rechnern, und niemand will die Build-Dateien mehr anfassen. Ich helfe Ihnen, diese Situation durch eine Build-Architektur zu ersetzen, die Ihr Team versteht und pflegen kann.
+Ein Build-System sollte unsichtbar sein. Ist es das nicht, verlieren Entwickler Zeit, Builds unterscheiden sich zwischen Rechnern, und niemand will die Build-Dateien mehr anfassen. Wir helfen Ihnen, diese Situation durch eine Build-Architektur zu ersetzen, die Ihr Team versteht und pflegen kann.
 
-Ich bin Autor von [CMake Best Practices](/cmake-best-practices/) und habe mit CMake an Produkten von Embedded-Geräten bis zu grossen plattformübergreifenden Anwendungen gearbeitet.
+Unser Gründer ist Autor von [CMake Best Practices](/cmake-best-practices/), und wir haben mit CMake an Produkten von Embedded-Geräten bis zu grossen plattformübergreifenden Anwendungen gearbeitet.
 
-## Wo ich helfen kann
+## Wo wir helfen können
 
 * **Legacy-Build-Systeme.** Modernisierung gewachsenen CMake-Codes und Migration von anderen Build-Systemen zu CMake.
 * **Build-Performance.** Herausfinden, wo die Build-Zeit wirklich verloren geht, und sie entfernen.
@@ -31,4 +31,4 @@ Ich bin Autor von [CMake Best Practices](/cmake-best-practices/) und habe mit CM
 
 Build-Systeme sind ein Teil der Delivery-Kette. Siehe auch [CI/CD & Entwicklerproduktivität](/services/software-delivery-consulting/).
 
-{% include contact-cta.html heading="Bremst Ihr Build-System Sie aus?" text="Beschreiben Sie Ihr Setup, und ich sage Ihnen, wo ich anfangen würde." button="Projekt besprechen" %}
+{% include contact-cta.html heading="Bremst Ihr Build-System Sie aus?" text="Beschreiben Sie Ihr Setup, und wir sagen Ihnen, wo wir anfangen würden." button="Projekt besprechen" %}

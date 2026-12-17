@@ -10,7 +10,7 @@ hero_darken: true
 image: /images/services_hero.jpg
 ---
 
-An assessment is a focused way to find out where the biggest levers are, without committing to a large project. You receive prioritized findings and a roadmap. What happens next is up to you: you can implement the recommendations yourself, with me, or not at all.
+An assessment is a focused way to find out where the biggest levers are, without committing to a large project. You receive prioritized findings and a roadmap. What happens next is up to you: you can implement the recommendations yourself, with us, or not at all.
 
 Scope and effort depend on your situation. We agree on both after a first conversation.
 
@@ -24,7 +24,7 @@ Scope and effort depend on your situation. We agree on both after a first conver
 
 **What you receive:** prioritized findings and actionable recommendations on maintainability, build performance, dependency management and reproducibility.
 
-**Afterwards:** I can implement the recommendations with your team, or coach your team to do it themselves.
+**Afterwards:** We can implement the recommendations with your team, or coach your team to do it themselves.
 
 ## CI/CD Performance & Cost Assessment {#cicd-assessment}
 
@@ -45,7 +45,7 @@ Scope and effort depend on your situation. We agree on both after a first conver
 
 **What you receive:** a prioritized optimization roadmap that weighs implementation effort against the expected business impact.
 
-**Afterwards:** I can implement the optimizations step by step and measure the effect against the baseline we established.
+**Afterwards:** We can implement the optimizations step by step and measure the effect against the baseline we established.
 
 ## Software Modernization Assessment {#modernization-assessment}
 
@@ -57,10 +57,10 @@ Scope and effort depend on your situation. We agree on both after a first conver
 
 **What you receive:** the identified technical risks and sources of technical debt, and an actionable roadmap for incremental improvement.
 
-**Afterwards:** I can work hands-on on the first steps of the roadmap alongside your team.
+**Afterwards:** We can work hands-on on the first steps of the roadmap alongside your team.
 
 ## Workshops
 
 If your team needs knowledge rather than an assessment, see [Consulting, Coaching & Training](/services/workshops/).
 
-{% include contact-cta.html heading="Which assessment fits your situation?" text="Describe your challenge and I will suggest where to start." button="Discuss your project" %}
+{% include contact-cta.html heading="Which assessment fits your situation?" text="Describe your challenge and we will suggest where to start." button="Discuss your project" %}

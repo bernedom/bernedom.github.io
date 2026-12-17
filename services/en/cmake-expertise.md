@@ -9,11 +9,11 @@ hero_image: /images/coding_hero.png
 image: /images/cmake-logo.png
 ---
 
-A build system should be invisible. When it is not, developers lose time, builds differ between machines and nobody wants to touch the build files anymore. I help you replace that situation with a build architecture that your team understands and can maintain.
+A build system should be invisible. When it is not, developers lose time, builds differ between machines and nobody wants to touch the build files anymore. We help you replace that situation with a build architecture that your team understands and can maintain.
 
-I am the author of [CMake Best Practices](/cmake-best-practices/) and have worked with CMake on products ranging from embedded devices to large cross-platform applications.
+Our founder is the author of [CMake Best Practices](/cmake-best-practices/), and we have worked with CMake on products ranging from embedded devices to large cross-platform applications.
 
-## Where I can help
+## Where we can help
 
 * **Legacy build systems.** Modernizing grown CMake code and migrating from other build systems to CMake.
 * **Build performance.** Finding out where build time is really spent and removing it.
@@ -31,4 +31,4 @@ I am the author of [CMake Best Practices](/cmake-best-practices/) and have worke
 
 Build systems are one part of the delivery chain. See also [CI/CD & Developer Productivity](/services/software-delivery-consulting/).
 
-{% include contact-cta.html heading="Is your build system holding you back?" text="Describe your setup and I will tell you where I would start." button="Discuss your project" %}
+{% include contact-cta.html heading="Is your build system holding you back?" text="Describe your setup and we will tell you where we would start." button="Discuss your project" %}

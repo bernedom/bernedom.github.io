@@ -1,4 +1,4 @@
 # Wird dezent auf der Startseite und der Kontaktseite angezeigt.
 # Auf show: true setzen und den Text anpassen, um Verfügbarkeit anzukündigen.
-show: false
-text: "Aktuell nehme ich neue Aufträge an. Kapazität ab Februar 2027."
+show: true
+text: "Aktuell nehmen wir neue Aufträge an. Kapazität ab Februar 2027."

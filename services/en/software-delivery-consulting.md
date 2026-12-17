@@ -11,7 +11,7 @@ image: /images/delivery_hero.jpg
 
 When developers wait for builds, pipelines fail for unclear reasons and releases need manual care, the cost is not only in the cloud bill. It shows up in slower development, lost focus and releases that nobody trusts.
 
-I design and optimize CI/CD systems with a focus on three things that go together:
+We design and optimize CI/CD systems with a focus on three things that go together:
 
 * **Speed.** Shorter feedback loops, faster builds, efficient testing and shorter pipeline runs.
 * **Reproducibility.** Builds and releases that are predictable and repeatable across environments.
@@ -21,7 +21,7 @@ Faster pipelines and lower costs are not opposites. Most of the time, work that 
 
 ## Measure first
 
-I optimize based on measurements, not assumptions. Depending on your situation, we look at:
+We optimize based on measurements, not assumptions. Depending on your situation, we look at:
 
 * Build and pipeline duration
 * Developer waiting time
@@ -33,9 +33,9 @@ I optimize based on measurements, not assumptions. Depending on your situation, 
 
 ## What sets this apart
 
-CI/CD problems rarely sit only in the CI configuration. Slow pipelines are often caused by the build system, the module structure of the application or the way tests are organized. I look at the whole chain, from application architecture and build system to development workflow and delivery infrastructure, and I implement the improvements myself where you want that.
+CI/CD problems rarely sit only in the CI configuration. Slow pipelines are often caused by the build system, the module structure of the application or the way tests are organized. We look at the whole chain, from application architecture and build system to development workflow and delivery infrastructure, and we implement the improvements ourselves where you want that.
 
-## What I do
+## What we do
 
 * Design and implement CI/CD pipelines
 * Analyse and optimize existing pipelines, including caching and parallelization
@@ -50,4 +50,4 @@ CI/CD problems rarely sit only in the CI configuration. Slow pipelines are often
 * Hands-on implementation of the roadmap
 * Coaching and [workshops](/services/workshops/) on pipeline design for your team
 
-{% include contact-cta.html heading="Want faster, cheaper and more reliable delivery?" text="Tell me about your pipelines and what hurts most." button="Discuss your project" %}
+{% include contact-cta.html heading="Want faster, cheaper and more reliable delivery?" text="Tell us about your pipelines and what hurts most." button="Discuss your project" %}

@@ -9,7 +9,7 @@ hero_image: /images/workshops_hero.jpg
 image: /images/workshops_hero.jpg
 ---
 
-Improvements last when the team understands them. Besides implementing changes myself, I help your team build the knowledge to maintain and develop them further.
+Improvements last when the team understands them. Besides implementing changes ourselves, We help your team build the knowledge to maintain and develop them further.
 
 ## Consulting
 
@@ -36,6 +36,6 @@ All workshops are tailored to your team and your codebase, from a few hours to m
 * Modern C++
 * Rust
 
-The CMake workshops are based on my book [CMake Best Practices](/cmake-best-practices/).
+The CMake workshops are based on the book [CMake Best Practices](/cmake-best-practices/).
 
-{% include contact-cta.html heading="Planning a workshop or a review?" text="Tell me about your team and your goals, and I will propose a format." button="Discuss your project" %}
+{% include contact-cta.html heading="Planning a workshop or a review?" text="Tell us about your team and your goals, and we will propose a format." button="Discuss your project" %}

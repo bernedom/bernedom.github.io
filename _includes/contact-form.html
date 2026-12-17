@@ -1,24 +1,21 @@
-<form action="https://formspree.io/f/mwpqpkzl" method="POST"
-style="display: flex; flex-direction: column; gap: 1em; max-width: 400px;">
-<label style="display: flex; flex-direction: column;">
-Your name:
-<input type="text" name="name" required>
-</label>
-<label style="display: flex; flex-direction: column;">
-Your email:
-<input type="email" name="email" required>
-</label>
-<label style="display: flex; flex-direction: column;">
-Your message:
-<textarea name="message" required></textarea>
-<input name="subject" type="hidden" value="Please contact {{ name }}" />
-<button type="submit" style="align-self: flex-start; border: 2px solid #6B7280; padding: 0.5em 1em;">Send</button>
-</form> 
-
-<p class="has-text-grey-light is-size-7" style="margin-top: 0.5em;">
-This form is handled by
-<a href="https://formspree.io/security/" target="_blank" rel="noopener noreferrer">
-Formspree.io
-</a>.
-Please review their privacy policy.
+{%- comment -%}
+  Replaces the former Formspree form with a plain mailto link: no third-party
+  service, no endpoint for spam bots. Kept under the old name so existing
+  includes keep working.
+{%- endcomment -%}
+{%- if page.lang == 'de' -%}
+  {%- assign subject = 'Anfrage über softwarecraft.ch' -%}
+  {%- assign label = 'E-Mail schreiben' -%}
+  {%- assign hint = 'Am schnellsten erreichen Sie uns per E-Mail. Ein paar Sätze zu Ihrer Situation genügen.' -%}
+{%- else -%}
+  {%- assign subject = 'Enquiry via softwarecraft.ch' -%}
+  {%- assign label = 'Email us' -%}
+  {%- assign hint = 'Email is the fastest way to reach us. A few sentences about your situation are enough.' -%}
+{%- endif -%}
+<p>{{ hint }}</p>
+<p>
+    <a class="button is-primary" href="mailto:info@softwarecraft.ch?subject={{ subject | uri_escape }}">
+        <span class="icon"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+        <span>{{ label }}</span>
+    </a>
 </p>

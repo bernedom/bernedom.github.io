@@ -10,7 +10,7 @@ hero_darken: true
 image: /images/services_hero.jpg
 ---
 
-I help engineering teams build better software and deliver it faster, more reliably and at lower cost. The four areas below complement each other, because the code, the build system and the delivery pipeline determine your productivity together.
+We help engineering teams build better software and deliver it faster, more reliably and at lower cost. The four areas below complement each other, because the code, the build system and the delivery pipeline determine your productivity together.
 
 ## [Software Engineering & Modernization](/services/project-work/)
 
@@ -30,6 +30,6 @@ Architecture reviews, technical assessments, team coaching and workshops, so tha
 
 ## Start small
 
-You do not need a large project to get started. The [assessments](/services/assessments/) are focused, clearly scoped entry points: you receive prioritized findings and a roadmap, and you decide how to continue. Beyond that I work in project-based consulting, hands-on development mandates, temporary team support or as a long-term technical advisor.
+You do not need a large project to get started. The [assessments](/services/assessments/) are focused, clearly scoped entry points: you receive prioritized findings and a roadmap, and you decide how to continue. Beyond that we work in project-based consulting, hands-on development mandates, temporary team support or as a long-term technical advisor.
 
-{% include contact-cta.html heading="Not sure which service fits?" text="Describe your situation in a few sentences. I will tell you honestly whether and how I can help." button="Discuss your project" %}
+{% include contact-cta.html heading="Not sure which service fits?" text="Describe your situation in a few sentences. we will tell you honestly whether and how we can help." button="Discuss your project" %}

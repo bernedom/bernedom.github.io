@@ -10,7 +10,7 @@ hero_darken: true
 image: /images/services_hero.jpg
 ---
 
-Ein Assessment ist ein fokussierter Weg herauszufinden, wo die grössten Hebel liegen, ohne sich auf ein grosses Projekt festzulegen. Sie erhalten priorisierte Erkenntnisse und eine Roadmap. Wie es weitergeht, entscheiden Sie: Sie können die Empfehlungen selbst umsetzen, mit mir, oder gar nicht.
+Ein Assessment ist ein fokussierter Weg herauszufinden, wo die grössten Hebel liegen, ohne sich auf ein grosses Projekt festzulegen. Sie erhalten priorisierte Erkenntnisse und eine Roadmap. Wie es weitergeht, entscheiden Sie: Sie können die Empfehlungen selbst umsetzen, mit uns, oder gar nicht.
 
 Umfang und Aufwand hängen von Ihrer Situation ab. Beides vereinbaren wir nach einem ersten Gespräch.
 
@@ -24,7 +24,7 @@ Umfang und Aufwand hängen von Ihrer Situation ab. Beides vereinbaren wir nach e
 
 **Was Sie erhalten:** priorisierte Erkenntnisse und umsetzbare Empfehlungen zu Wartbarkeit, Build-Performance, Abhängigkeitsmanagement und Reproduzierbarkeit.
 
-**Danach:** Ich kann die Empfehlungen mit Ihrem Team umsetzen oder Ihr Team coachen, es selbst zu tun.
+**Danach:** Wir können die Empfehlungen mit Ihrem Team umsetzen oder Ihr Team coachen, es selbst zu tun.
 
 ## CI/CD Performance & Cost Assessment {#cicd-assessment}
 
@@ -45,7 +45,7 @@ Umfang und Aufwand hängen von Ihrer Situation ab. Beides vereinbaren wir nach e
 
 **Was Sie erhalten:** eine priorisierte Optimierungs-Roadmap, die Umsetzungsaufwand und erwarteten geschäftlichen Nutzen gegeneinander abwägt.
 
-**Danach:** Ich kann die Optimierungen Schritt für Schritt umsetzen und die Wirkung an der zuvor ermittelten Baseline messen.
+**Danach:** Wir können die Optimierungen Schritt für Schritt umsetzen und die Wirkung an der zuvor ermittelten Baseline messen.
 
 ## Software Modernization Assessment {#modernization-assessment}
 
@@ -57,10 +57,10 @@ Umfang und Aufwand hängen von Ihrer Situation ab. Beides vereinbaren wir nach e
 
 **Was Sie erhalten:** die identifizierten technischen Risiken und Quellen technischer Schulden sowie eine umsetzbare Roadmap für schrittweise Verbesserung.
 
-**Danach:** Ich kann die ersten Schritte der Roadmap praktisch an der Seite Ihres Teams umsetzen.
+**Danach:** Wir können die ersten Schritte der Roadmap praktisch an der Seite Ihres Teams umsetzen.
 
 ## Workshops
 
 Braucht Ihr Team Wissen statt eines Assessments, siehe [Beratung, Coaching & Training](/services/workshops/).
 
-{% include contact-cta.html heading="Welches Assessment passt zu Ihrer Situation?" text="Beschreiben Sie Ihre Herausforderung, und ich schlage vor, wo man anfängt." button="Projekt besprechen" %}
+{% include contact-cta.html heading="Welches Assessment passt zu Ihrer Situation?" text="Beschreiben Sie Ihre Herausforderung, und wir schlagen vor, wo man anfängt." button="Projekt besprechen" %}
