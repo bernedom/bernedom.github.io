@@ -13,7 +13,7 @@ description: SoftwareCraft GmbH - Expert Software Delivery, CMake Expertise, C++
 #
 languages: ["en", "de"]
 default_lang: "en"
-exclude_from_localization: ["assets/images", "assets/css"]
+exclude_from_localization: ["assets/images", "assets/css", "assets/vendor"]
 parallel_localization: true
 
 # Your website URL (e.g. http://barryclark.github.io or http://www.barryclark.co)

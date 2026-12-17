@@ -12,19 +12,10 @@
             href="{{ site.baseurl }}/favicon.png"
         {% endif %}
     >
-    <script defer src="https://unpkg.com/alpinejs@3.9.0/dist/cdn.min.js"></script>
-    <script
-        src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"
-    ></script>
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
-        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
-        crossorigin="anonymous"
-        referrerpolicy="no-referrer"
-    >
+    <script defer src="{{ '/assets/vendor/alpinejs/alpine-3.9.0.min.js' | relative_url }}"></script>
+    <link rel="stylesheet" href="{{ '/assets/vendor/fontawesome/css/all.min.css' | relative_url }}">
     {% unless site.hide_share_buttons %}
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma-social@1/bin/bulma-social.min.css">
+        <link rel="stylesheet" href="{{ '/assets/vendor/bulma-social/bulma-social.min.css' | relative_url }}">
     {% endunless %}
     {%- comment -%}
       jekyll-seo-tag does not know about the /de/ prefix and would emit a wrong
