@@ -54,6 +54,13 @@ plugins:
   - jekyll-feed # Create an Atom feed using the official Jekyll feed gem
   - jekyll-seo-tag
 
+# Keep presentation pages out of the generated sitemap
+defaults:
+  - scope:
+      path: "presentations/**/*"
+    values:
+      sitemap: false
+
 # Exclude these files from your production _site
 exclude:
   - Gemfile

@@ -1,0 +1,53 @@
+# SoftwareCraft
+
+> Independent software engineering consultancy in Bülach, Switzerland. SoftwareCraft helps engineering teams build, modernize and deliver complex, long-lived software products, with expertise in C++, Rust, embedded Linux, CMake and CI/CD.
+
+SoftwareCraft GmbH is the independent consultancy of Dominik Berner, a software engineer, consultant, author and conference speaker with more than 20 years of professional software development experience. The company works with organizations developing medical devices, industrial and embedded systems, robotics, scientific software and other complex products. Engagements combine hands-on implementation, technical consulting and knowledge transfer.
+
+The primary website language is English. German versions of the main pages are available under `/de/`. Unless explicitly identified as German, the links below lead to English content.
+
+## Main pages
+
+- [Home](https://softwarecraft.ch/): Company overview, common engineering challenges and areas of expertise.
+- [Services](https://softwarecraft.ch/services/): Overview of engineering, modernization, build system, CI/CD and training services.
+- [Showcase](https://softwarecraft.ch/showcase/): Examples of successful software projects.
+- [About Dominik Berner](https://softwarecraft.ch/about/): Professional background, experience and working principles.
+- [Contact](https://softwarecraft.ch/about/contact/): Discuss a project or technical challenge with SoftwareCraft.
+- [Blog](https://softwarecraft.ch/blog/): Articles about software engineering, CMake, embedded systems, CI/CD and technical leadership.
+- [CMake Best Practices](https://softwarecraft.ch/cmake-best-practices/): Dominik Berner's book about modern, maintainable and scalable CMake builds.
+
+## Services
+
+- [Software Engineering & Modernization](https://softwarecraft.ch/services/project-work/): Hands-on C++ and Rust development, incremental modernization, technical debt reduction, architecture and embedded Linux with Yocto.
+- [Build Systems & CMake](https://softwarecraft.ch/services/cmake-expertise/): Legacy build modernization, build performance, dependency management, cross-platform development and reproducible builds.
+- [CI/CD & Developer Productivity](https://softwarecraft.ch/services/software-delivery-consulting/): Measurement-based pipeline optimization, shorter feedback loops, reproducible releases and lower infrastructure costs.
+- [Assessments](https://softwarecraft.ch/services/assessments/): Focused reviews of CMake builds, CI/CD pipelines and legacy codebases, with prioritized findings and actionable roadmaps.
+- [Consulting, Coaching & Training](https://softwarecraft.ch/services/workshops/): Architecture reviews, technical advisory, team coaching and tailored workshops on CMake, C++, Rust, builds and CI/CD.
+
+## Selected technical articles
+
+### CMake and C++
+
+- [The 7 CMake anti-patterns that eat your time and energy](https://softwarecraft.ch/most-common-cmake-anti-patterns/): Common CMake mistakes and more maintainable alternatives.
+- [Organizing CMake presets](https://softwarecraft.ch/cmake-presets-best-practices/): How to structure and organize CMake presets for project configurations.
+- [CMake line by line - Creating a library](https://softwarecraft.ch/cmake-library-setup/): Setting up a CMake library, including symbol visibility and installation.
+- [Optimize your code for reduced cost of change](https://softwarecraft.ch/reduce-cost-of-change-in-your-code/): Design considerations for long-lived software and sustainable maintenance costs.
+
+### CI/CD and embedded Linux
+
+- [Faster build times with artifact based CI](https://softwarecraft.ch/artifact-based-ci/): Reducing redundant CI work through artifact storage and reuse.
+- [Bringing Secure Boot to Embedded Linux with Yocto](https://softwarecraft.ch/secure-boot-yocto/): A practical secure-boot implementation for a Raspberry Pi CM4 using Yocto.
+- [Encryption at Rest for a Raspberry Pi using Yocto](https://softwarecraft.ch/encryption-at-rest/): LUKS encryption, initramfs, cryptsetup and per-device provisioning on embedded Linux.
+- [Making Releases a Non-Issue: Speeding Up Delivery for Embedded Devices](https://softwarecraft.ch/speeding-up-embedded-delivery/): Improving the build and delivery process for embedded-device software.
+
+## Deutsch
+
+- [Startseite](https://softwarecraft.ch/de/): Überblick über SoftwareCraft und die angebotenen Engineering-Leistungen.
+- [Dienstleistungen](https://softwarecraft.ch/de/services/): Softwareentwicklung, Modernisierung, CMake, CI/CD, Beratung und Training.
+- [Über Dominik Berner](https://softwarecraft.ch/de/about/): Beruflicher Hintergrund und Arbeitsweise.
+- [Kontakt](https://softwarecraft.ch/de/about/contact/): Projekte und technische Herausforderungen besprechen.
+
+## Feeds and discovery
+
+- [Atom feed](https://softwarecraft.ch/feed.xml): Subscribe to new blog articles.
+- [XML sitemap](https://softwarecraft.ch/sitemap.xml): Machine-readable index of the site's public pages.
