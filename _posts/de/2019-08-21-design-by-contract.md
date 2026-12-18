@@ -2,7 +2,7 @@
 layout: post
 title: Vertraglich zugesicherte Code-Robustheit
 image: /images/cpp_logo.png
-unlisted: true
+lang: de
 ---
 
 **99.9% der Softwarefehler werden von Programmierer verursacht.** Testen und Code Reviews helfen zwar, sind aber nicht immer genug. Viel schöner wäre es, wenn ich als Programmierer eine falsche Verwendung meines Codes von vornherein Abfangen könnte. Mit "Design by Contract" kriegen wir Softwareingenieure ein Werkzeug für genau diesen Zweck in die Hände. 
